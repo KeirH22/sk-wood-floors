@@ -1,0 +1,52 @@
+/* Customer reviews and the official Checkatrade score widget. */
+.checkatrade-trust { display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:36px;background:var(--cream);border:1px solid var(--line);padding:28px 32px;margin-bottom:38px }
+.checkatrade-trust p { font-size:.88rem;max-width:440px;margin:10px 0 14px;color:var(--muted) }
+.checkatrade-widget { min-width:0;max-width:100%;min-height:120px;display:flex;align-items:center;justify-content:center;flex-direction:column }
+.checkatrade-widget iframe { max-width:100%;border:0 }
+.checkatrade-widget:not(:has(> :not(script))) { min-height:0 }
+.checkatrade-trust:not(:has(.checkatrade-widget > :not(script))) { grid-template-columns:1fr }
+.reviews-hero { padding:42px 0 68px }
+.reviews-hero-layout { display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:8% }
+.reviews-intro h1 { font-size:clamp(2.9rem,5vw,4.7rem);line-height:1.09;margin:20px 0 26px }
+.reviews-intro h1 em { display:inline }
+.reviews-intro .eyebrow { color:var(--gold-dark) }
+.reviews-intro p { color:var(--muted);max-width:540px;font-size:.95rem }
+.reviews-intro .reviews-lead { font-size:1.16rem;line-height:1.6;color:var(--ink);max-width:460px }
+.reviews-intro .text-link { margin-top:8px }
+.reviews-score-panel { padding:32px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold-dark);min-width:0 }
+.reviews-score-panel h2 { font-size:2rem;line-height:1.2;margin:14px 0 22px }
+.reviews-score-panel p { color:var(--muted);font-size:.81rem;margin:20px 0 }
+.review-platform { color:var(--gold-dark);font-size:.72rem;font-weight:650;letter-spacing:.04em }
+.page-reviews .review-card { background:transparent;display:flex;flex-direction:column;min-width:0 }
+.page-reviews .review-card blockquote { flex:1 }
+.page-reviews .review-card blockquote p { margin:0 }
+.review-source { font-size:.72rem;line-height:1.7;text-decoration:underline;text-underline-offset:4px;display:inline-block;align-self:flex-start;padding-block:12px;margin-top:6px }
+.review-source:hover { color:var(--gold-dark) }
+.review-invite { display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);gap:10%;align-items:center }
+.review-invite p { max-width:620px;color:var(--muted);font-size:.92rem;margin-bottom:0 }
+.review-invite-actions { display:flex;flex-direction:column;gap:14px;align-items:stretch }
+.review-invite-actions .btn { justify-content:space-between }
+.review-services { display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10%;align-items:start }
+.review-services p { color:#dedfd6;max-width:460px;font-size:.92rem;margin-bottom:26px }
+.review-service-links a { display:flex;justify-content:space-between;align-items:center;gap:18px;border-bottom:1px solid #505644;padding:20px 0;font-size:.86rem;line-height:1.6;color:#f7f5ef }
+.review-service-links a:first-child { border-top:1px solid #505644 }
+.review-service-links a:hover { color:#f5d2a7 }
+.review-service-links a span { flex-shrink:0;font-size:1.1rem }
+@media(max-width:900px) {
+  .reviews-hero-layout { gap:5%;grid-template-columns:minmax(0,1fr) minmax(0,1fr) }
+  .reviews-score-panel { padding:25px }
+  .review-invite { gap:6%;grid-template-columns:minmax(0,1fr) minmax(0,.8fr) }
+  .review-services { gap:7% }
+}
+@media(max-width:680px) {
+  .checkatrade-trust { grid-template-columns:1fr;padding:24px 20px;gap:20px;margin-bottom:30px }
+  .checkatrade-trust .text-link { font-size:.75rem }
+  .reviews-hero { padding:25px 0 42px }
+  .reviews-hero-layout,.review-invite,.review-services { grid-template-columns:1fr;gap:30px }
+  .reviews-intro h1 { font-size:clamp(2.65rem,10vw,3.65rem);margin:18px 0 22px }
+  .reviews-intro p { font-size:.88rem }
+  .reviews-intro .reviews-lead { font-size:1.06rem }
+  .reviews-score-panel { padding:26px 22px }
+  .reviews-score-panel h2 { font-size:1.9rem }
+  .review-services h2 br { display:none }
+}
